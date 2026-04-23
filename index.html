@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Tanisha ❤️</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        text-align: center;
+        margin-top: 60px;
+    }
+
+    h1 {
+        color: white;
+        font-size: 40px;
+    }
+
+    button {
+        padding: 15px 25px;
+        font-size: 20px;
+        background-color: #ff4d6d;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+    .popup {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        padding: 25px;
+        border-radius: 20px;
+        width: 320px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        text-align: center;
+    }
+
+    #photo {
+        width: 250px;
+        border-radius: 15px;
+        margin-top: 10px;
+    }
+</style>
+
+</head>
+<body>
+
+<h1>For My Tanisha ❤️</h1>
+<p>Click below, please 💌</p>
+
+<button onclick="showPopup()">Click Me</button>
+
+<div class="popup" id="popup">
+    <p id="message"></p>
+    <img id="photo">
+    <button onclick="nextMessage()">Next ❤️</button>
+</div>
+
+<script>
+    let messages = [
+        "Tanisha... I know you're angry 😔",
+        "But seeing your smile makes everything better 💖",
+        "I miss this smile so much 💔",
+        "I'm really sorry for everything...",
+        "You're my happiness ❤️",
+        "Please come back... let's fix this together 🤝",
+        "I love you Tanisha ❤️ — Mayank"
+    ];
+
+    let photos = [
+        "t1.jpeg",
+        "t2.jpeg",
+        "t3.jpeg",
+        "t4.jpeg",
+        "t5.jpeg",
+        "t6.jpeg",
+        "t7.jpeg"
+    ];
+
+    let index = 0;
+
+    function showPopup() {
+        document.getElementById("popup").style.display = "block";
+        updateMessage();
+    }
+
+    function nextMessage() {
+        index++;
+        if(index >= messages.length) index = messages.length - 1;
+        updateMessage();
+    }
+
+    function updateMessage() {
+        document.getElementById("message").innerText = messages[index];
+        document.getElementById("photo").src = photos[index];
+    }
+</script>
+
+</body>
+</html>
